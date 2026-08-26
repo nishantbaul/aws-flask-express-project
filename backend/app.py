@@ -8,6 +8,12 @@ def home():
         "message": "Flask backend is running!"
     })
 
+@app.route("/api/health")
+def health():
+    return jsonify({
+        "status": "healthy"
+    })
+
 @app.route("/api/hello")
 def hello():
     return jsonify({
